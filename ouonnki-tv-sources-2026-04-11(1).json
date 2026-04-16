@@ -1,0 +1,742 @@
+[
+  {
+    "id": "54a1a0f0-54c6-4f8c-8c93-b7f40c833368",
+    "name": "快云|点播",
+    "url": "https://www.kuaiyunzy.com/api.php/provide/vod/",
+    "detailUrl": "https://www.kuaiyunzy.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "ae68a34c-bb9f-45e9-870f-41d0ba29dccb",
+    "name": "新浪|点播",
+    "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+    "detailUrl": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "af5f70d7-599f-4c88-847e-3c0f76669dc1",
+    "name": "火狐|点播",
+    "url": "https://hhzyapi.com/api.php/provide/vod/",
+    "detailUrl": "https://hhzyapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "78102a8f-4f89-43af-97e9-e4f1feac4eab",
+    "name": "奇虎|点播",
+    "url": "https://caiji.qhzyapi.com/api.php/provide/vod/",
+    "detailUrl": "https://caiji.qhzyapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "4cea9ce3-a5c7-448f-acd9-8d80571509f5",
+    "name": "最大|点播",
+    "url": "http://zuidazy.me/api.php/provide/vod/",
+    "detailUrl": "http://zuidazy.me/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "f7964d08-8d28-45dd-8362-33e38b9aec24",
+    "name": "魔都|点播",
+    "url": "https://caiji.moduapi.cc/api.php/provide/vod/",
+    "detailUrl": "https://caiji.moduapi.cc/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "430bdbbb-785e-4b9a-b73b-bede8478cbd1",
+    "name": "速博|点播",
+    "url": "https://subocaiji.com/api.php/provide/vod/",
+    "detailUrl": "https://subocaiji.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "52528bc6-f9ac-442a-a712-bd3b423bc574",
+    "name": "无尽|点播",
+    "url": "https://api.wujinapi.com/api.php/provide/vod/",
+    "detailUrl": "https://api.wujinapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "be82594d-b985-49d9-94bc-d5cad0e33d5e",
+    "name": "飘零|点播",
+    "url": "https://p2100.net/api.php/provide/vod/",
+    "detailUrl": "https://p2100.net/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "20c2eb5d-e0aa-42ea-90e0-790a475544fd",
+    "name": "百度|点播",
+    "url": "https://api.apibdzy.com/api.php/provide/vod/",
+    "detailUrl": "https://api.apibdzy.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "74528e6b-08e9-4cfa-b9e0-f9bd6590ea58",
+    "name": "虎牙|点播",
+    "url": "https://www.huyaapi.com/api.php/provide/vod/",
+    "detailUrl": "https://www.huyaapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "4316ed53-9d5f-4b6e-9710-9b75dca2c385",
+    "name": "天翼|点播",
+    "url": "https://www.911ysw.top/tianyi.php/provide/vod/",
+    "detailUrl": "https://www.911ysw.top/tianyi.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "60b8d660-4571-44dd-b620-4c282325c8f8",
+    "name": "飘花|点播",
+    "url": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
+    "detailUrl": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "181048ee-f47c-4f5e-8f91-f4b1a396287a",
+    "name": "卧龙|点播",
+    "url": "https://collect.wolongzyw.com/api.php/provide/vod/",
+    "detailUrl": "https://collect.wolongzyw.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "f2ee7a2b-fde7-4e17-889f-2f343c08e1ad",
+    "name": "樱花|点播",
+    "url": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+    "detailUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "4578b47b-5612-4399-8849-1e2b36b9d932",
+    "name": "闪电|点播",
+    "url": "http://sdzyapi.com/api.php/provide/vod/",
+    "detailUrl": "http://sdzyapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "5ba9891d-f3e8-4406-adcb-a63140d3e30b",
+    "name": "快车|点播",
+    "url": "https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/",
+    "detailUrl": "https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "6cae8b8a-2605-4735-8fd8-7c5b532e8ab5",
+    "name": "熊掌|点播",
+    "url": "https://xzcjz.com/api.php/provide/vod/",
+    "detailUrl": "https://xzcjz.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "e4ca42f5-ea52-4b7d-b9fd-f9bbc1c0e6c7",
+    "name": "快看|点播",
+    "url": "https://www.kuaikan-api.com/api.php/provide/vod/",
+    "detailUrl": "https://www.kuaikan-api.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "8b67559c-bf93-4b7d-8603-f1722700e407",
+    "name": "飞速|点播",
+    "url": "https://www.feisuzyapi.com/api.php/provide/vod/",
+    "detailUrl": "https://www.feisuzyapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "d163ed1d-96f4-469b-98fc-bce556beaa99",
+    "name": "红牛|点播",
+    "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+    "detailUrl": "https://www.hongniuzy2.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "876b9506-2f09-4820-9025-e697c3bb88ef",
+    "name": "暴风|点播",
+    "url": "https://bfzyapi.com/api.php/provide/vod/",
+    "detailUrl": "https://bfzyapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "55fd997c-97ac-49c1-93f5-3306fb4e97a4",
+    "name": "量子|点播",
+    "url": "https://cj.lziapi.com/api.php/provide/vod/",
+    "detailUrl": "https://cj.lziapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "f235dc8c-72fa-4151-ac67-755c45a47f8b",
+    "name": "非凡|点播",
+    "url": "http://cj.ffzyapi.com/api.php/provide/vod/",
+    "detailUrl": "http://cj.ffzyapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "1c00b640-74b1-403d-a8ba-d0f45d0d87a8",
+    "name": "ikun|点播",
+    "url": "https://ikunzyapi.com/api.php/provide/vod/",
+    "detailUrl": "https://ikunzyapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "e30e1f02-e651-4e0a-9080-a994bd3fcdd7",
+    "name": "索尼|点播",
+    "url": "https://suoniapi.com/api.php/provide/vod/",
+    "detailUrl": "https://suoniapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "77929fab-a452-42ed-a5b0-71039d1ec8cb",
+    "name": "四九|点播",
+    "url": "https://49zyw.com/api.php/provide/vod/",
+    "detailUrl": "https://49zyw.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "295f4e70-93ff-4bcb-8895-9d3d76260ccc",
+    "name": "极速|点播",
+    "url": "https://jszyapi.com/api.php/provide/vod",
+    "detailUrl": "https://jszyapi.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "dc3c46be-1ea6-4781-9190-f31a27b1e14b",
+    "name": "豪华|点播",
+    "url": "https://hhzyapi.com/api.php/provide/vod",
+    "detailUrl": "https://hhzyapi.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "114d92d9-d6eb-4f66-a27f-018b128433bc",
+    "name": "U酷|点播",
+    "url": "https://api.ukuapi.com/api.php/provide/vod/",
+    "detailUrl": "https://api.ukuapi.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "25338329-2b0a-4394-af3a-b1ec2fd996fa",
+    "name": "丫丫|点播",
+    "url": "https://cj.yayazy.net/api.php/provide/vod/",
+    "detailUrl": "https://cj.yayazy.net/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "3f47b0f2-d653-4ea9-8eec-15d957e23ff8",
+    "name": "牛牛|点播",
+    "url": "https://api.niuniuzy.me/api.php/provide/vod/",
+    "detailUrl": "https://api.niuniuzy.me/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "82df8750-1a35-4b99-b656-e93e2be7ba8b",
+    "name": "小黄人|点播",
+    "url": "https://iqyi.xiaohuangrentv.com/api.php/provide/vod/",
+    "detailUrl": "https://iqyi.xiaohuangrentv.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "226af5d5-261d-4674-a156-0643b5d05a57",
+    "name": "华为吧|点播",
+    "url": "https://hw8.live/api.php/provide/vod/",
+    "detailUrl": "https://hw8.live/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "c8b247cb-f8ad-4701-a00b-62aeddcd7f0d",
+    "name": "业余|点播",
+    "url": "https://yyff.540734621.xyz/api.php/provide/vod/",
+    "detailUrl": "https://yyff.540734621.xyz/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "235208c3-b435-4ef7-b0bd-1ac3696a2aec",
+    "name": "官网|点播",
+    "url": "http://gwcms.cttv.vip/api.php/provide/vod/",
+    "detailUrl": "http://gwcms.cttv.vip/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "03661a67-5f0b-4dbe-b081-76b7b20b5e53",
+    "name": "刺桐|点播",
+    "url": "http://ys9.cttv.vip/api.php/provide/vod/",
+    "detailUrl": "http://ys9.cttv.vip/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "db9d8af9-8741-4a8e-85fd-74fa8f72241e",
+    "name": "黑木耳|点播",
+    "url": "https://www.heimuer.tv/api.php/provide/vod",
+    "detailUrl": "https://www.heimuer.tv/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "b5f9f55a-0a34-44ee-9c12-226386f5fc30",
+    "name": "360|点播",
+    "url": "https://360zy.com/api.php/provide/vod/",
+    "detailUrl": "https://360zy.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "fabd86fe-c9ca-40a0-816b-b6483a427619",
+    "name": "海外看|点播",
+    "url": "https://haiwaikan.com/api.php/provide/vod/",
+    "detailUrl": "https://haiwaikan.com/api.php/provide/vod/",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "f56a5ca3-5a3a-404f-9099-976d3446f4bf",
+    "name": "海外看資源",
+    "url": "http://haiwaikan.com/api.php/provide/vod",
+    "detailUrl": "http://haiwaikan.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "18de3a97-2028-47da-b229-9fc38990a0a8",
+    "name": "天空資源",
+    "url": "http://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8",
+    "detailUrl": "http://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "722ae482-1d47-45cb-af0e-d171096cadf7",
+    "name": "丝袜资源",
+    "url": "http://siwazyw.cc/api.php/provide/vod",
+    "detailUrl": "http://siwazyw.cc/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "3a90ffa2-1b76-455c-ba64-c596e7b4550c",
+    "name": "网民电影",
+    "url": "http://prinevillesda.org/api.php/provide/vod",
+    "detailUrl": "http://prinevillesda.org/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "3f3e801a-b9e7-482c-aebd-6646c32f0910",
+    "name": "飘花电影",
+    "url": "http://www.zzrhgg.com/api.php/provide/vod",
+    "detailUrl": "http://www.zzrhgg.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "7ea7616d-18f7-410a-8604-a643edaea369",
+    "name": "艾旦影视",
+    "url": "http://lovedan.net/api.php/provide/vod",
+    "detailUrl": "http://lovedan.net/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": false,
+    "updatedAt": "2026-04-11T02:33:34.962Z"
+  },
+  {
+    "id": "df3d200e-70dd-4aa2-af7a-4732b75798fb",
+    "name": "百度资源",
+    "url": "http://api.apibdzy.com/api.php/provide/vod",
+    "detailUrl": "http://api.apibdzy.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "43a9b1cc-a82c-435a-8eac-dda5fee3d9d7",
+    "name": "快播资源",
+    "url": "http://www.kuaibozy.com/api.php/provide/vod",
+    "detailUrl": "http://www.kuaibozy.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "60009c32-a1bb-4748-a022-a41431137af5",
+    "name": "飞速资源",
+    "url": "http://feisuzy.com/api.php/provide/vod",
+    "detailUrl": "http://feisuzy.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "4ee1a5ed-d83d-4138-8e59-750dff5b44ee",
+    "name": "闪电资源",
+    "url": "http://sdzyapi.com/api.php/provide/vod",
+    "detailUrl": "http://sdzyapi.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "55cc265a-01ca-4455-82a0-51eee514df57",
+    "name": "樱花资源网",
+    "url": "http://m3u8.apiyhzy.com/api.php/provide/vod",
+    "detailUrl": "http://m3u8.apiyhzy.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "3b8b4fe8-37e3-4bac-9d9c-f0105836455c",
+    "name": "北斗星资源",
+    "url": "http://m3u8.bdxzyapi.com/api.php/provide/vod",
+    "detailUrl": "http://m3u8.bdxzyapi.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "d3015abd-e7af-494c-8094-4e17ffdcab02",
+    "name": "U酷资源",
+    "url": "http://api.ukuapi.com/api.php/provide/vod",
+    "detailUrl": "http://api.ukuapi.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "78cd4669-f7e1-47e3-a86a-9ef464886b37",
+    "name": "老鸭资源采集",
+    "url": "http://api.apilyzy.com/api.php/provide/vod",
+    "detailUrl": "http://api.apilyzy.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "1ee7d4e2-698f-4e60-9ca6-ae1a5d275c16",
+    "name": "奥斯卡资源网",
+    "url": "http://aosikazy.com/api.php/provide/vod",
+    "detailUrl": "http://aosikazy.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": false,
+    "updatedAt": "2026-04-11T02:31:53.030Z"
+  },
+  {
+    "id": "60de5e30-2e2d-4345-baef-c687166d7cea",
+    "name": "光速资源",
+    "url": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+    "detailUrl": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "90f6f8b1-d071-47a9-995c-1d0b8d813f9f",
+    "name": "金鹰资源",
+    "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+    "detailUrl": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "b57517e3-3b77-4b4c-b4e4-f5587a406689",
+    "name": "閃電資源",
+    "url": "http://sdzyapi.com/api.php/provide/vod/from/sdm3u8",
+    "detailUrl": "http://sdzyapi.com/api.php/provide/vod/from/sdm3u8",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "46d54c14-357f-4154-801a-3bda038ae033",
+    "name": "探探资源",
+    "url": "http://apittzy.com/api.php/provide/vod",
+    "detailUrl": "http://apittzy.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "24186673-2a44-4d0e-9a14-6922a2b17c79",
+    "name": "快车资源",
+    "url": "http://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8",
+    "detailUrl": "http://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "06ca871c-35b5-4e51-9778-a6bc49dcc5c3",
+    "name": "影库资源网",
+    "url": "http://api.ykapi.net/api.php/provide/vod",
+    "detailUrl": "http://api.ykapi.net/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "12276e06-a0e2-47c0-b709-18437977fd3a",
+    "name": "森林资源",
+    "url": "http://slapibf.com/api.php/provide/vod",
+    "detailUrl": "http://slapibf.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": false,
+    "updatedAt": "2026-04-11T02:33:08.255Z"
+  },
+  {
+    "id": "f3a916cf-3978-4a37-a689-8d239b7b8b18",
+    "name": "唐人街2",
+    "url": "http://tangrenjie.tv/api.php/provide/vod/at/xm",
+    "detailUrl": "http://tangrenjie.tv/api.php/provide/vod/at/xm",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "45b33600-ade7-4418-916c-eefc6ea7ef18",
+    "name": "酷点资源",
+    "url": "http://kudian10.com/api.php/provide/vod",
+    "detailUrl": "http://kudian10.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "24c7d2aa-315e-4e95-88a8-8b1c593b7430",
+    "name": "卧龙资源",
+    "url": "http://collect.wolongzyw.com/api.php/provide/vod",
+    "detailUrl": "http://collect.wolongzyw.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "0008c499-8f47-4994-9e62-0f7e0655aad2",
+    "name": "酷点资源",
+    "url": "http://api.kuapi.cc/api.php/provide/vod",
+    "detailUrl": "http://api.kuapi.cc/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "4abd8fdd-2966-4274-857f-69102da2f4fb",
+    "name": "唐人街",
+    "url": "http://tangrenjie.tv/api.php/provide/vod",
+    "detailUrl": "http://tangrenjie.tv/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "45f7d8d1-01f1-48be-8f58-a9b337b262e2",
+    "name": "乐活影视",
+    "url": "http://lehootv.com/api.php/provide/vod",
+    "detailUrl": "http://lehootv.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "4b3d19e6-e99c-4bc6-a8cd-a5d7390ffe9e",
+    "name": "天堂资源",
+    "url": "http://vipmv.cc/api.php/provide/vod",
+    "detailUrl": "http://vipmv.cc/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "79a00368-b849-4926-9379-b616d6a03872",
+    "name": "39影視",
+    "url": "http://39kan.com/api.php/provide/vod",
+    "detailUrl": "http://39kan.com/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "ac57e86e-f201-4eb0-aab5-a701e471f414",
+    "name": "优质资源库",
+    "url": "http://api.1080zyku.com/inc/api.php/provide/vod",
+    "detailUrl": "http://api.1080zyku.com/inc/api.php/provide/vod",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "6646f4ff-0de8-4cdb-8369-708bdbf48d27",
+    "name": "開放電影",
+    "url": "http://vod-demo.onrender.com/pubdovod.php",
+    "detailUrl": "http://vod-demo.onrender.com/pubdovod.php",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "c713699f-3b51-496f-b672-ff29b8a48447",
+    "name": "量子資源",
+    "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+    "detailUrl": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  },
+  {
+    "id": "0dd7f54d-0e56-42aa-8c9a-216fb822ea0c",
+    "name": "紅牛資源",
+    "url": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+    "detailUrl": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+    "timeout": 3000,
+    "retry": 3,
+    "isEnabled": true,
+    "updatedAt": "2026-04-10T09:45:57.679Z"
+  }
+]
